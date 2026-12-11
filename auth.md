@@ -21,3 +21,15 @@ gcloud auth print-access-token
 ```bash
 gcloud auth configure-docker REGION-docker.pkg.dev
 ```
+
+### Application login
+
+```bash
+gcloud auth application-default login
+```
+
+For using service account, add
+
+```bash
+ --impersonate-service-account=lens-api@lence-2026.iam.gserviceaccount.co
+```
